@@ -27,5 +27,6 @@ return {
 				reindent_linewise = true,
 			},
 		})
+		-- require("mini.completion").setup()
 	end
 }

@@ -39,8 +39,10 @@ vim.cmd("highlight EndOfBuffer gui=bold")
 vim.cmd("highlight Whitespace gui=bold")
 vim.cmd("highlight Normal guibg=NONE")
 
+-- Diagnosticos en pantalla
+---@type vim.diagnostic.Opts
 vim.diagnostic.config({
-	virtual_lines = true,
+	virtual_text = true,
 	signs = {
 		text = {
 			[vim.diagnostic.severity.ERROR] = ' ',
@@ -57,8 +59,29 @@ vim.diagnostic.config({
 	}
 })
 
+-- Soporte experimental de UI2
+require("vim._core.ui2").enable({
+	enable = true, -- Whether to enable or disable the UI.
+	msg = {     -- Options related to the message module.
+		---@type 'cmd'|'msg' Default message target, either in the
+		---cmdline or in a separate ephemeral message window.
+		---@type string|table<string, 'cmd'|'msg'|'pager'> Default message target
+		---or table mapping |ui-messages| kinds and triggers to a target.
+		targets = 'cmd',
+		dialog = { -- Options related to dialog window.
+			height = 0.5, -- Maximum height.
+		},
+		messagesopt = {    -- Options related to msg window.
+			maxheight = 0.5, -- Maximum height.
+			timeout = 4000, -- Time a message is visible in the message window.
+		},
+		pager = {  -- Options related to message window.
+			height = 1, -- Maximum height.
+		},
+	},
+})
+
 -- Configuración externa
 require("keys")
 require("lsp-cfg")
 require("lazy-cfg")
-require("futheline-cfg")

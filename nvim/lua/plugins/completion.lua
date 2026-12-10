@@ -1,10 +1,15 @@
 return {
 	"Saghen/blink.cmp",
-	dependencies = { "rafamadriz/friendly-snippets" },
+	dependencies = { "rafamadriz/friendly-snippets", "saghen/blink.lib" },
 	version = "2.*",
-	build = "cargo build --release",
-	event = "BufReadPre",
+	build = function()
+		require("blink.cmp").build():pwait()
+	end,
+	event = "VeryLazy",
+	---@module "blink.cmp"
+	---@type blink.cmp.Config
 	opts = {
+		-- fuzzy = { implementation = "rust" },
 		completion = {
 			menu = {
 				max_height = 30,

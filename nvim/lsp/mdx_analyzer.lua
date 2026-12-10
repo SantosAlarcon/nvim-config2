@@ -1,4 +1,4 @@
-vim.lsp.config["mdx_analyzer"] = {
+return {
 	cmd = {
 		"mdx-language-server", "--stdio"
 	},

@@ -1,4 +1,4 @@
-vim.lsp.config["astro"] = {
+return {
 	cmd = { "astro-ls", "--stdio" },
 	filetypes = { "astro" },
 	init_options = {

@@ -1,4 +1,4 @@
-vim.lsp.config["emmet_ls"] = {
+return {
 	cmd = { "emmet-ls", "--stdio" },
 	filetypes = { "html", "css" },
 	init_options = {

@@ -1,5 +1,6 @@
 return {
-	"lewis9961/gitsigns.nvim",
+	"lewis6991/gitsigns.nvim",
+	event = "VeryLazy",
 	config = function()
 		require("gitsigns").setup()
 	end

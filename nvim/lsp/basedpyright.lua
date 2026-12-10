@@ -1,4 +1,4 @@
-vim.lsp.config["basedpyright"] = {
+return {
 	capabilities = {
 		basedpyright = {
 			analysis = {
@@ -9,3 +9,5 @@ vim.lsp.config["basedpyright"] = {
 	cmd = { "basedpyright-langserver", "--stdio" },
 	filetypes = { "python" }
 }
+
+-- vim.lsp.config("basedpyright")

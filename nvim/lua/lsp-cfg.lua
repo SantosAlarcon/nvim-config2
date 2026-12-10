@@ -1,5 +1,5 @@
 local servers = { "lua_ls", "basedpyright", "ts_ls", "biome", "astro", "jsonls", "cssls", "html_ls", "emmet_ls",
-	"intelephense", "mdx_analyzer" }
+	"intelephense", "mdx_analyzer", "just", "bashls", "shuck" }
 
 local capabilities = vim.lsp.protocol.make_client_capabilities()
 
@@ -47,3 +47,8 @@ vim.api.nvim_create_autocmd('LspAttach', {
 		end
 	end,
 })
+
+-- vim.lsp.handlers["textDocument/publishDiagnostics"] = vim.lsp.with(
+-- 	vim.lsp.diagnostic.on_publish_diagnostics,
+-- 	{ virtual_text = true, signs = true }
+-- )

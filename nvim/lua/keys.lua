@@ -4,7 +4,7 @@ vim.g.mapleader = ","
 
 map("n", "<c-s>", ":w<cr>", { silent = true, desc = "Guardar archivo actual" })
 map("n", "<c-r>", ":source %<cr>", { silent = true, desc = "Recargar archivo actual" })
-map("n", "<c-l>", "Vyp", { desc = "Duplicar línea" })
+map("n", "<s-L>", "Vyp", { desc = "Duplicar línea" })
 map("n", "<c-a>", "ggVG", { desc = "Seleccionar todo" })
 
 -- Buffer
@@ -19,7 +19,7 @@ map("n", "<leader>rn", ":lua vim.lsp.buf.rename()<cr>", { silent = true, desc = 
 
 -- Plugins
 map("n", "<leader>l", ":Lazy<cr>", { silent = true, desc = "Cargar Lazy" })
-map("n", "<leader>m", ":Mason<cr>", { silent = true, desc = "Cargar Mason" })
+-- map("n", "<leader>m", ":Mason<cr>", { silent = true, desc = "Cargar Mason" })
 
 -- Depuración
 map("n", "<leader>db", ":DapToggleBreakpoint<cr>", { silent = true, desc = "Añadir/Quitar punto de ruptura" })

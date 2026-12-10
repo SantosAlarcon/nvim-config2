@@ -1,4 +1,4 @@
-vim.lsp.config["html_ls"] = {
+return {
 	cmd = { "vscode-html-language-server", "--stdio" },
 	filetypes = { "html" },
 	init_options = {
